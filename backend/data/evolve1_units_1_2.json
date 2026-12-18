@@ -1,0 +1,714 @@
+{
+  "book": {
+    "slug": "evolve-1",
+    "title": "EVOLVE Student's Book 1",
+    "l1_code": "fa",
+    "l2_code": "en",
+    "cefr_level": "A1"
+  },
+  "units": [
+    {
+      "unit_number": 1,
+      "title": "I AM ...",
+      "objectives": [
+        "say where you're from",
+        "ask for and give personal information",
+        "check into a hotel",
+        "write a profile",
+        "meet new people"
+      ],
+      "lessons": [
+        {
+          "lesson_code": "1.1",
+          "order_index": 1,
+          "title": "I'M BRAZILIAN. AND YOU?",
+          "objective": "say where you're from",
+          "prerequisite_lesson_code": null,
+          "lesson_slice": {
+            "pages": "2-3",
+            "vocabulary": [
+              {"en": "Brazil / Brazilian", "fa": "برزیل / برزیلی"},
+              {"en": "China / Chinese", "fa": "چین / چینی"},
+              {"en": "Colombia / Colombian", "fa": "کلمبیا / کلمبیایی"},
+              {"en": "Japan / Japanese", "fa": "ژاپن / ژاپنی"},
+              {"en": "Mexico / Mexican", "fa": "مکزیک / مکزیکی"},
+              {"en": "Peru / Peruvian", "fa": "پرو / پرویی"},
+              {"en": "Russia / Russian", "fa": "روسیه / روسی"},
+              {"en": "Spain / Spanish", "fa": "اسپانیا / اسپانیایی"},
+              {"en": "the United States / American", "fa": "آمریکا / آمریکایی"},
+              {"en": "Iran / Iranian", "fa": "ایران / ایرانی (مثال شخصی‌سازی‌شده برای زبان‌آموز)"}
+            ],
+            "grammar_focus": {
+              "title": "I am (= I'm), you are (= you're)",
+              "rules": [
+                "Affirmative: I'm Brazilian. You're from Mexico City.",
+                "Negative: I'm not from Lima. You're not from Bogotá.",
+                "Questions & Short Answers: Are you from Tokyo? Yes, I am. / No, I'm not.",
+                "Accuracy Check: Always use 'I' with 'am' (I'm Spanish, NOT Am Spanish)."
+              ],
+              "l1_interference_notes": [
+                "Persian learners often drop 'am/are' before nouns or adjectives (e.g., 'I student' instead of 'I'm a student' or 'I from Tehran' instead of 'I'm from Tehran').",
+                "Watch 'Yes, I am' (never contract affirmative short answers to 'Yes, I'm')."
+              ]
+            },
+            "sample_dialogues": [
+              "Hi! I'm Yessica. I'm Peruvian, and I'm from Callao.",
+              "Hi, Max. Are you a teacher? - No, I'm not a teacher! I'm a student."
+            ],
+            "pronunciation_focus": "Contracted forms I'm / You're and clear /v/ vs /w/ or final consonants."
+          },
+          "cold_recall_items": [
+            {
+              "id": "1.1-q1",
+              "item_type": "translate_produce",
+              "prompt_fa": "به انگلیسی بگو: «من ایرانی هستم و اهل تهران هستم.»",
+              "expected_patterns": ["i am iranian", "i'm iranian", "from tehran"],
+              "expected_example": "I'm Iranian, and I'm from Tehran.",
+              "hint_words": ["I'm", "Iranian", "from"]
+            },
+            {
+              "id": "1.1-q2",
+              "item_type": "question_form",
+              "prompt_fa": "چطور به انگلیسی از کسی می‌پرسی: «آیا تو اهل مکزیک هستی؟»",
+              "expected_patterns": ["are you from mexico"],
+              "expected_example": "Are you from Mexico?",
+              "hint_words": ["Are you", "from"]
+            },
+            {
+              "id": "1.1-q3",
+              "item_type": "short_answer",
+              "prompt_fa": "به سؤال «Are you a teacher?» پاسخ کوتاه مثبت بده (بدون مخفف کردن!).",
+              "expected_patterns": ["yes, i am", "yes i am"],
+              "expected_example": "Yes, I am.",
+              "hint_words": ["Yes", "I am"]
+            },
+            {
+              "id": "1.1-q4",
+              "item_type": "error_fix",
+              "prompt_fa": "جمله غلط «Am Spanish.» را درست بنویس یا بگو.",
+              "expected_patterns": ["i am spanish", "i'm spanish"],
+              "expected_example": "I'm Spanish.",
+              "hint_words": ["I'm"]
+            }
+          ]
+        },
+        {
+          "lesson_code": "1.2",
+          "order_index": 2,
+          "title": "WHAT'S YOUR LAST NAME?",
+          "objective": "ask for and give personal information",
+          "prerequisite_lesson_code": "1.1",
+          "lesson_slice": {
+            "pages": "4-5",
+            "vocabulary": [
+              {"en": "first name", "fa": "نام کوچک"},
+              {"en": "last name (= family name)", "fa": "نام خانوادگی"},
+              {"en": "email address", "fa": "آدرس ایمیل"},
+              {"en": "college name", "fa": "نام کالج / دانشگاه"},
+              {"en": "company name", "fa": "نام شرکت"},
+              {"en": "dot (.), at (@), underscore (_)", "fa": "نقطه، ات، آندرلاین در ایمیل"},
+              {"en": "Uh-huh", "fa": "آها / بله (نشان‌دادن گوش‌دادن در مکالمه)"}
+            ],
+            "grammar_focus": {
+              "title": "What's ... ?, It's ...",
+              "rules": [
+                "Questions: What's your first name? What's the name of your college?",
+                "Answers: It's Juana. It's Garcia College.",
+                "Accuracy Check: Use the apostrophe (') in What's and It's."
+              ],
+              "l1_interference_notes": [
+                "Persian learners sometimes say 'What your name?' dropping 'is'/'s, or confuse 'It's' with 'Its'."
+              ]
+            },
+            "sample_dialogues": [
+              "What's your email address? - It's juanagarcia@bestmail.com.",
+              "My last name is Garcia. G-A-R-C-I-A."
+            ],
+            "pronunciation_focus": "Saying the English alphabet clearly (A, E, I, G, J, R, W)."
+          },
+          "cold_recall_items": [
+            {
+              "id": "1.2-q1",
+              "item_type": "question_form",
+              "prompt_fa": "به انگلیسی بپرس: «نام خانوادگی شما چیست؟»",
+              "expected_patterns": ["what's your last name", "what is your last name", "family name"],
+              "expected_example": "What's your last name?",
+              "hint_words": ["What's", "last name"]
+            },
+            {
+              "id": "1.2-q2",
+              "item_type": "answer_form",
+              "prompt_fa": "به سؤال «What's your email address?» با یک ایمیل فرضی پاسخ کامل بده (با It's).",
+              "expected_patterns": ["it's ", "it is ", "@"],
+              "expected_example": "It's sara@bestmail.com.",
+              "hint_words": ["It's", "@"]
+            },
+            {
+              "id": "1.2-q3",
+              "item_type": "vocab",
+              "prompt_fa": "سه نماد «.»، «@» و «_» در آدرس ایمیل به انگلیسی چه خوانده می‌شوند؟",
+              "expected_patterns": ["dot", "at", "underscore"],
+              "expected_example": "dot, at, underscore",
+              "hint_words": ["dot", "at"]
+            },
+            {
+              "id": "1.2-q4",
+              "item_type": "error_fix",
+              "prompt_fa": "جمله «Whats the name of your company? Its Omega.» را اصلاح کن.",
+              "expected_patterns": ["what's", "it's"],
+              "expected_example": "What's the name of your company? It's Omega.",
+              "hint_words": ["apostrophe"]
+            }
+          ]
+        },
+        {
+          "lesson_code": "1.3",
+          "order_index": 3,
+          "title": "THIS IS THE KEY",
+          "objective": "check into a hotel",
+          "prerequisite_lesson_code": "1.2",
+          "lesson_slice": {
+            "pages": "6-7",
+            "vocabulary": [
+              {"en": "zero (oh) to ten", "fa": "اعداد ۰ تا ۱۰"},
+              {"en": "cell phone number", "fa": "شماره موبایل"},
+              {"en": "room number", "fa": "شماره اتاق"},
+              {"en": "key", "fa": "کلید"},
+              {"en": "Please sign here. Here's a pen.", "fa": "لطفاً اینجا امضا کنید. بفرمایید خودکار."},
+              {"en": "How do you spell your last name?", "fa": "نام خانوادگی‌تان را چطور هجی می‌کنید؟"}
+            ],
+            "grammar_focus": {
+              "title": "Hotel check-in functional language & checking spelling",
+              "rules": [
+                "Clerk: Welcome to ...! What's your cell phone number? This is the key. It's room 6B.",
+                "Guest: I'm here for three nights. It's (593) 555-2192.",
+                "Insider English: Say 'zero' or 'oh' for 0 in room/phone numbers."
+              ],
+              "l1_interference_notes": [
+                "Watch 'This is the key' vs 'It's room 6B' and vowel contrast /ɪ/ (six) vs /i/ (three, key)."
+              ]
+            },
+            "sample_dialogues": [
+              "Welcome to New York! What's your name? - I'm Paulo Vasques. I'm here for three nights."
+            ],
+            "pronunciation_focus": "Short /ɪ/ (six, is, information) vs long /i/ (three, key, email, please)."
+          },
+          "cold_recall_items": [
+            {
+              "id": "1.3-q1",
+              "item_type": "functional",
+              "prompt_fa": "در هتل بگو: «من برای سه شب اینجا هستم.»",
+              "expected_patterns": ["here for three nights", "for 3 nights"],
+              "expected_example": "I'm here for three nights.",
+              "hint_words": ["here", "nights"]
+            },
+            {
+              "id": "1.3-q2",
+              "item_type": "functional",
+              "prompt_fa": "چطور از کارمند یا مهمان می‌پرسی: «نام خانوادگی‌ات را چطور هجی می‌کنی؟»",
+              "expected_patterns": ["how do you spell your last name"],
+              "expected_example": "How do you spell your last name?",
+              "hint_words": ["How", "spell"]
+            },
+            {
+              "id": "1.3-q3",
+              "item_type": "functional",
+              "prompt_fa": "به انگلیسی بگو: «شماره موبایلت چیه؟»",
+              "expected_patterns": ["what's your cell phone number", "what is your cell phone number", "phone number"],
+              "expected_example": "What's your cell phone number?",
+              "hint_words": ["cell phone number"]
+            },
+            {
+              "id": "1.3-q4",
+              "item_type": "pronunciation_vocab",
+              "prompt_fa": "در شماره‌تلفن عدد 0 غیر از zero به چه شکل کوتاه دیگری گفته می‌شود؟",
+              "expected_patterns": ["oh", "o"],
+              "expected_example": "oh",
+              "hint_words": ["oh"]
+            }
+          ]
+        },
+        {
+          "lesson_code": "1.4",
+          "order_index": 4,
+          "title": "MY PROFILE",
+          "objective": "write a profile",
+          "prerequisite_lesson_code": "1.3",
+          "lesson_slice": {
+            "pages": "8-9",
+            "vocabulary": [
+              {"en": "salesperson", "fa": "فروشنده"},
+              {"en": "artist", "fa": "هنرمند"},
+              {"en": "teacher", "fa": "معلم"},
+              {"en": "student", "fa": "دانش‌آموز / دانشجو"},
+              {"en": "hotel clerk", "fa": "کارمند پذیرش هتل"},
+              {"en": "doctor", "fa": "پزشک"},
+              {"en": "chef", "fa": "سرآشپز"},
+              {"en": "server", "fa": "گارسون"}
+            ],
+            "grammar_focus": {
+              "title": "Joining ideas with 'but', 'I live in...', and Register (Hello vs Hi/Hey)",
+              "rules": [
+                "Use 'but' to connect two different ideas: I'm Peruvian, but my home is in the United States.",
+                "Use 'I live in [city]' for where your home is now.",
+                "Capitalize I, names of people/places/companies/schools, nationalities, and sentence starts; end statements with a period."
+              ],
+              "l1_interference_notes": [
+                "Don't forget indefinite article 'a/an' before singular jobs: 'I'm a student', 'I'm an artist' (Persian has no 'a/an' here!)."
+              ]
+            },
+            "sample_dialogues": [
+              "Hello. My name is Juan Carlos Fernandez. I am Peruvian. I am from Trujillo, but I live in Lima now. I am a salesperson."
+            ],
+            "pronunciation_focus": "Indefinite article linking ('an artist', 'a student')."
+          },
+          "cold_recall_items": [
+            {
+              "id": "1.4-q1",
+              "item_type": "produce",
+              "prompt_fa": "یک پروفایل دو جمله‌ای درباره خودت بنویس که «اهل کجایی، ولی الان کجا زندگی می‌کنی» (با but و live in).",
+              "expected_patterns": ["but", "live in"],
+              "expected_example": "I'm from Shiraz, but I live in Tehran.",
+              "hint_words": ["from", "but", "live in"]
+            },
+            {
+              "id": "1.4-q2",
+              "item_type": "article_job",
+              "prompt_fa": "به انگلیسی بگو: «من یک دانشجو هستم.» (حواست به حرف تعریف a باشد!)",
+              "expected_patterns": ["i'm a student", "i am a student"],
+              "expected_example": "I'm a student.",
+              "hint_words": ["a student"]
+            },
+            {
+              "id": "1.4-q3",
+              "item_type": "vocab",
+              "prompt_fa": "معادل انگلیسی «سرآشپز» و «هنرمند» را بنویس.",
+              "expected_patterns": ["chef", "artist"],
+              "expected_example": "chef, artist",
+              "hint_words": ["chef", "artist"]
+            },
+            {
+              "id": "1.4-q4",
+              "item_type": "register",
+              "prompt_fa": "برای موقعیت رسمی کاری بین Hello، Hi و Hey کدام مناسب‌تر است؟",
+              "expected_patterns": ["hello"],
+              "expected_example": "Hello",
+              "hint_words": ["Hello"]
+            }
+          ]
+        },
+        {
+          "lesson_code": "1.5",
+          "order_index": 5,
+          "title": "TIME TO SPEAK: People from history",
+          "objective": "meet new people",
+          "prerequisite_lesson_code": "1.4",
+          "lesson_slice": {
+            "pages": "10",
+            "vocabulary": [
+              {"en": "Good evening.", "fa": "عصر/شب بخیر."},
+              {"en": "How are you? - I'm fine, thanks. And you?", "fa": "حالت چطوره؟ - خوبم، ممنون. شما چطور؟"},
+              {"en": "Gabi, this is Caio. - Nice to meet you.", "fa": "گابی، این کایو هست. - از آشنایی با شما خوشبختم."},
+              {"en": "See you later. - Bye.", "fa": "بعداً می‌بینمت. - خداحافظ."}
+            ],
+            "grammar_focus": {
+              "title": "Unit 1 consolidation: greetings, introductions, goodbyes, personal details",
+              "rules": [
+                "Greeting: Good evening / Hello. How are you? -> I'm fine, thanks.",
+                "Introduction: [Name], this is [Name]. -> Nice to meet you.",
+                "Goodbye: See you later. -> Bye."
+              ],
+              "l1_interference_notes": [
+                "Use 'This is [Name]' (not 'He/She is [Name]') when introducing someone."
+              ]
+            },
+            "sample_dialogues": [
+              "A: Gabi, this is Caio. B: Hi, Gabi. Nice to meet you. C: Nice to meet you, Caio."
+            ],
+            "pronunciation_focus": "Natural intonation in 'Nice to meet you' and 'How are you?'."
+          },
+          "cold_recall_items": [
+            {
+              "id": "1.5-q1",
+              "item_type": "functional",
+              "prompt_fa": "چطور دوستت «علی» را به «سارا» معرفی می‌کنی؟ (سارا، این علی است.)",
+              "expected_patterns": ["sara, this is ali", "sara this is ali"],
+              "expected_example": "Sara, this is Ali.",
+              "hint_words": ["this is"]
+            },
+            {
+              "id": "1.5-q2",
+              "item_type": "functional",
+              "prompt_fa": "در جواب معرفی یک نفر چه می‌گویی؟ (از آشنایی با شما خوشبختم.)",
+              "expected_patterns": ["nice to meet you"],
+              "expected_example": "Nice to meet you.",
+              "hint_words": ["Nice", "meet"]
+            },
+            {
+              "id": "1.5-q3",
+              "item_type": "functional",
+              "prompt_fa": "به سؤال «How are you?» مودبانه جواب بده و متقابلاً حال طرف را بپرس.",
+              "expected_patterns": ["fine", "and you"],
+              "expected_example": "I'm fine, thanks. And you?",
+              "hint_words": ["fine", "And you"]
+            },
+            {
+              "id": "1.5-q4",
+              "item_type": "functional",
+              "prompt_fa": "یک خداحافظی طبیعی بگو: «بعداً می‌بینمت.»",
+              "expected_patterns": ["see you later"],
+              "expected_example": "See you later.",
+              "hint_words": ["See you"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unit_number": 2,
+      "title": "GREAT PEOPLE",
+      "objectives": [
+        "talk about your family",
+        "describe friends and family",
+        "talk about ages and birthdays",
+        "write a post about friends in a photo",
+        "compare information about friends and family"
+      ],
+      "lessons": [
+        {
+          "lesson_code": "2.1",
+          "order_index": 6,
+          "title": "A FAMILY PARTY",
+          "objective": "talk about your family",
+          "prerequisite_lesson_code": "1.5",
+          "lesson_slice": {
+            "pages": "12-13",
+            "vocabulary": [
+              {"en": "grandmother / grandfather / grandparents", "fa": "مادربزرگ / پدربزرگ / پدربزرگ و مادربزرگ"},
+              {"en": "mother (mom) / father (dad) / parents", "fa": "مادر / پدر / والدین"},
+              {"en": "husband / wife (wives)", "fa": "شوهر / همسر(زن)"},
+              {"en": "son / daughter / child (children)", "fa": "پسر / دختر / فرزند(فرزندان)"},
+              {"en": "brother / sister / aunt / uncle / cousin", "fa": "برادر / خواهر / خاله-عمه / دایی-عمو / پسر-دختر عمو-خاله..."},
+              {"en": "numbers 11–100", "fa": "اعداد ۱۱ تا ۱۰۰"}
+            ],
+            "grammar_focus": {
+              "title": "is / are in statements and yes/no questions",
+              "rules": [
+                "Use 'is' ('s) with he and she: He's my brother. She's ten.",
+                "Use 'are' ('re) with we, you, and they: Are your children here? Yes, they are.",
+                "Register Check: Formal (grandfather, father, mother) at work vs Informal (grandpa, dad, mom) with family."
+              ],
+              "l1_interference_notes": [
+                "Persian uses 'او' for both he and she! Persian learners very often mix up 'he' vs 'she' and 'his' vs 'her'.",
+                "Watch irregular plurals: child -> children (NOT childs), wife -> wives."
+              ]
+            },
+            "sample_dialogues": [
+              "Are your children here? - Yes, they are. David... He's my son. He's eight.",
+              "Is he your husband? - No, he's my brother Marcus."
+            ],
+            "pronunciation_focus": "Plural endings /s/, /z/ (cousins, parents) and he's / she's."
+          },
+          "cold_recall_items": [
+            {
+              "id": "2.1-q1",
+              "item_type": "grammar",
+              "prompt_fa": "به انگلیسی بپرس: «آیا او (مذکر) برادر توست؟»",
+              "expected_patterns": ["is he your brother"],
+              "expected_example": "Is he your brother?",
+              "hint_words": ["Is he", "brother"]
+            },
+            {
+              "id": "2.1-q2",
+              "item_type": "grammar",
+              "prompt_fa": "جمع کلمه «child» و «wife» به انگلیسی چیست؟",
+              "expected_patterns": ["children", "wives"],
+              "expected_example": "children, wives",
+              "hint_words": ["children", "wives"]
+            },
+            {
+              "id": "2.1-q3",
+              "item_type": "produce",
+              "prompt_fa": "درباره خواهرت یا مادرت بگو که چند سالش است (با She's).",
+              "expected_patterns": ["she's ", "she is "],
+              "expected_example": "She's my sister. She's twenty-three.",
+              "hint_words": ["She's"]
+            },
+            {
+              "id": "2.1-q4",
+              "item_type": "vocab",
+              "prompt_fa": "حالت غیررسمی و صمیمی کلمات father و mother چیست؟",
+              "expected_patterns": ["dad", "mom"],
+              "expected_example": "dad, mom",
+              "hint_words": ["dad", "mom"]
+            }
+          ]
+        },
+        {
+          "lesson_code": "2.2",
+          "order_index": 7,
+          "title": "THEY'RE REALLY FUNNY!",
+          "objective": "describe friends and family",
+          "prerequisite_lesson_code": "2.1",
+          "lesson_slice": {
+            "pages": "14-15",
+            "vocabulary": [
+              {"en": "old / young", "fa": "پیر / جوان"},
+              {"en": "short / tall", "fa": "قدکوتاه / قدبلند"},
+              {"en": "boring / interesting", "fa": "کسل‌کننده / جالب"},
+              {"en": "friendly / shy", "fa": "خوش‌برخورد / خجالتی"},
+              {"en": "funny / smart", "fa": "بامزه / باهوش"},
+              {"en": "really / very", "fa": "خیلی (تقویت‌کننده صفت)"}
+            ],
+            "grammar_focus": {
+              "title": "is not / are not",
+              "rules": [
+                "After pronouns (he, she, we, you, they): use 's not / 're not (She's not tall. We're not in Texas).",
+                "After nouns (people, places, things): use isn't / aren't (Erika isn't old. My parents aren't from Miami).",
+                "really and very go BEFORE adjectives: She's very smart."
+              ],
+              "l1_interference_notes": [
+                "Persian places adjectives AFTER nouns, whereas English puts them before nouns or after 'to be' without 'a/an' when alone (e.g. 'She's smart', NOT 'She's a smart')."
+              ]
+            },
+            "sample_dialogues": [
+              "My mom is short and my dad is tall. They're not boring! They're both really funny.",
+              "She's shy, but she's friendly, too."
+            ],
+            "pronunciation_focus": "Stress on intensifiers 'really' and 'very'."
+          },
+          "cold_recall_items": [
+            {
+              "id": "2.2-q1",
+              "item_type": "grammar",
+              "prompt_fa": "به انگلیسی بگو: «دوست من کسل‌کننده نیست. او خیلی بامزه است.»",
+              "expected_patterns": ["isn't boring", "is not boring", "funny"],
+              "expected_example": "My friend isn't boring. He's really funny.",
+              "hint_words": ["isn't", "really", "funny"]
+            },
+            {
+              "id": "2.2-q2",
+              "item_type": "vocab",
+              "prompt_fa": "متضاد صفات «tall» و «friendly» را از لغات درس بنویس.",
+              "expected_patterns": ["short", "shy"],
+              "expected_example": "short, shy",
+              "hint_words": ["short", "shy"]
+            },
+            {
+              "id": "2.2-q3",
+              "item_type": "grammar_rule",
+              "prompt_fa": "جمله «She is a smart.» چه ایرادی دارد؟ شکل درستش را بگو.",
+              "expected_patterns": ["she is smart", "she's smart"],
+              "expected_example": "She's smart.",
+              "hint_words": ["She's smart"]
+            },
+            {
+              "id": "2.2-q4",
+              "item_type": "negative",
+              "prompt_fa": "این جمله را منفی کن: «We're from Argentina.»",
+              "expected_patterns": ["we're not from argentina", "we aren't from argentina", "we are not from argentina"],
+              "expected_example": "We're not from Argentina.",
+              "hint_words": ["We're not"]
+            }
+          ]
+        },
+        {
+          "lesson_code": "2.3",
+          "order_index": 8,
+          "title": "WHEN IS YOUR BIRTHDAY?",
+          "objective": "talk about ages and birthdays",
+          "prerequisite_lesson_code": "2.2",
+          "lesson_slice": {
+            "pages": "16-17",
+            "vocabulary": [
+              {"en": "January – December", "fa": "ماه‌های میلادی ژانویه تا دسامبر"},
+              {"en": "Ordinal dates (first, second, third, ... thirty-first)", "fa": "اعداد ترتیبی تاریخ"},
+              {"en": "How old is he/she?", "fa": "او چند سالش است؟"},
+              {"en": "When's your/his/her birthday?", "fa": "تولد تو/او کی است؟"},
+              {"en": "No, sorry / Sorry, I mean ...", "fa": "نه ببخشید / ببخشید، منظورم ... است (اصلاح خود)"}
+            ],
+            "grammar_focus": {
+              "title": "Asking/saying ages and birthdays + prepositions 'on' (dates) / 'in' (months)",
+              "rules": [
+                "Ages: He's three years old. / She's eight.",
+                "Birthdays: His party is on March 29. My birthday is February eighth.",
+                "Real-world strategy: Correct yourself with 'No, sorry, ...' or 'Sorry, I mean ...'."
+              ],
+              "l1_interference_notes": [
+                "Persian says 'من ۲۰ سال دارم' (have), so learners wrongly say 'I have 20 years old'! In English ALWAYS use 'to be': 'I'm 20 years old'."
+              ]
+            },
+            "sample_dialogues": [
+              "How old is he? - He's three years old. - When's his birthday? - It's March 28."
+            ],
+            "pronunciation_focus": "Word stress in -teen vs -ty numbers: thirTEEN / THIRty, fifTEEN / FIFty."
+          },
+          "cold_recall_items": [
+            {
+              "id": "2.3-q1",
+              "item_type": "l1_fix",
+              "prompt_fa": "خطای رایج فارسی: جمله غلط «I have 24 years old.» را اصلاح کن.",
+              "expected_patterns": ["i'm 24", "i am 24", "twenty-four"],
+              "expected_example": "I'm 24 years old.",
+              "hint_words": ["I'm", "years old"]
+            },
+            {
+              "id": "2.3-q2",
+              "item_type": "question_form",
+              "prompt_fa": "به انگلیسی بپرس: «تولد مادرت کی هست؟»",
+              "expected_patterns": ["when's your mom's birthday", "when is your mother's birthday", "when's her birthday"],
+              "expected_example": "When's your mother's birthday?",
+              "hint_words": ["When's", "birthday"]
+            },
+            {
+              "id": "2.3-q3",
+              "item_type": "date_vocab",
+              "prompt_fa": "تاریخ «۸ مه» و «۲۱ مارس» را به انگلیسی با عدد ترتیبی بنویس یا بگو.",
+              "expected_patterns": ["may eighth", "march twenty-first"],
+              "expected_example": "May eighth, March twenty-first",
+              "hint_words": ["eighth", "twenty-first"]
+            },
+            {
+              "id": "2.3-q4",
+              "item_type": "strategy",
+              "prompt_fa": "وقتی وسط حرف‌زدن عدد را اشتباه گفتی و می‌خواهی خودت را اصلاح کنی چه عبارتی می‌گویی؟",
+              "expected_patterns": ["no, sorry", "sorry, i mean", "i mean"],
+              "expected_example": "Sorry, I mean ...",
+              "hint_words": ["Sorry, I mean"]
+            }
+          ]
+        },
+        {
+          "lesson_code": "2.4",
+          "order_index": 9,
+          "title": "HERE'S MY BAND",
+          "objective": "write a post about friends in a photo",
+          "prerequisite_lesson_code": "2.3",
+          "lesson_slice": {
+            "pages": "18-19",
+            "vocabulary": [
+              {"en": "in (Seattle / a band)", "fa": "در"},
+              {"en": "next to", "fa": "کنارِ"},
+              {"en": "between", "fa": "بینِ (دو نفر/چیز)"},
+              {"en": "on the left / on the right", "fa": "در سمت چپ / در سمت راست"}
+            ],
+            "grammar_focus": {
+              "title": "Prepositions of place + 'and' + object pronoun 'me' after prepositions",
+              "rules": [
+                "Prepositions: Nuwa is on the left. Joshua is on the right. Guy is between Nuwa and me.",
+                "Accuracy Check: After prepositions, use 'me', NOT 'I' (Guy is next to me, NOT next to I).",
+                "Writing Skill: Use 'and' to connect words ('interesting and smart') or two sentences."
+              ],
+              "l1_interference_notes": [
+                "Persian learners sometimes say 'between Ali and I' instead of 'between Ali and me'."
+              ]
+            },
+            "sample_dialogues": [
+              "We're four college students in Seattle, and we're in a band. Joshua is on the right. Guy is between Nuwa and me."
+            ],
+            "pronunciation_focus": "Listening for short forms: Here's = Here is, She's = She is, We're = We are."
+          },
+          "cold_recall_items": [
+            {
+              "id": "2.4-q1",
+              "item_type": "accuracy_check",
+              "prompt_fa": "جمله غلط «He's between Sara and I.» را اصلاح کن.",
+              "expected_patterns": ["between sara and me"],
+              "expected_example": "He's between Sara and me.",
+              "hint_words": ["me"]
+            },
+            {
+              "id": "2.4-q2",
+              "item_type": "prepositions",
+              "prompt_fa": "به انگلیسی بگو: «دوستم کنارِ من است و در سمت چپ قرار دارد.»",
+              "expected_patterns": ["next to me", "on the left"],
+              "expected_example": "My friend is next to me, on the left.",
+              "hint_words": ["next to me", "on the left"]
+            },
+            {
+              "id": "2.4-q3",
+              "item_type": "short_forms",
+              "prompt_fa": "شکل کامل دو عبارت «Here's» و «We're» چیست؟",
+              "expected_patterns": ["here is", "we are"],
+              "expected_example": "Here is, We are",
+              "hint_words": ["Here is", "We are"]
+            },
+            {
+              "id": "2.4-q4",
+              "item_type": "writing",
+              "prompt_fa": "دو صفت «friendly» و «smart» را با «and» در یک جمله درباره دوستت به کار ببر.",
+              "expected_patterns": ["friendly and smart", "smart and friendly"],
+              "expected_example": "My best friend is friendly and smart.",
+              "hint_words": ["and"]
+            }
+          ]
+        },
+        {
+          "lesson_code": "2.5",
+          "order_index": 10,
+          "title": "TIME TO SPEAK: True for me",
+          "objective": "compare information about friends and family",
+          "prerequisite_lesson_code": "2.4",
+          "lesson_slice": {
+            "pages": "20",
+            "vocabulary": [
+              {"en": "True for me.", "fa": "برای من هم همین‌طوره / درسته."},
+              {"en": "Not true for me.", "fa": "برای من این‌طور نیست."},
+              {"en": "Really? (for surprise)", "fa": "واقعاً؟"},
+              {"en": "... is the same. / ... is different.", "fa": "... یکسان است / ... متفاوت است."}
+            ],
+            "grammar_focus": {
+              "title": "Unit 2 consolidation: comparing family, ages, nationalities, and personalities",
+              "rules": [
+                "My mom is Iranian. -> True for me! / Not true for me. My mom is...",
+                "My birthday is in May. (Use 'in' + month).",
+                "Presenting comparisons: Ali is the same. Sara is different."
+              ],
+              "l1_interference_notes": [
+                "Use 'in' before month alone ('in May') vs 'on' before month + day ('on May 8')."
+              ]
+            },
+            "sample_dialogues": [
+              "My dad is 50. - True for me! / My mom is Brazilian. - Not true for me."
+            ],
+            "pronunciation_focus": "Rising intonation for surprise ('Really?')."
+          },
+          "cold_recall_items": [
+            {
+              "id": "2.5-q1",
+              "item_type": "functional",
+              "prompt_fa": "اگر هم‌کلاسی‌ات گفت «My dad is 50» و برای تو هم همین‌طور است، چه می‌گویی؟",
+              "expected_patterns": ["true for me"],
+              "expected_example": "True for me.",
+              "hint_words": ["True"]
+            },
+            {
+              "id": "2.5-q2",
+              "item_type": "preposition_month",
+              "prompt_fa": "به انگلیسی بگو: «تولدم در ماه می (May) است.»",
+              "expected_patterns": ["birthday is in may", "in may"],
+              "expected_example": "My birthday is in May.",
+              "hint_words": ["in May"]
+            },
+            {
+              "id": "2.5-q3",
+              "item_type": "compare",
+              "prompt_fa": "درباره خانواده‌ات یک جمله با صفت شخصیت یا سن بگو (مثلاً My dad is... یا My best friend is...).",
+              "expected_patterns": ["my ", " is "],
+              "expected_example": "My best friend is very smart.",
+              "hint_words": ["My", "is"]
+            },
+            {
+              "id": "2.5-q4",
+              "item_type": "functional",
+              "prompt_fa": "برای نشان دادن تعجب کوتاه و طبیعی در مکالمه چه کلمه‌ای می‌گویی؟",
+              "expected_patterns": ["really"],
+              "expected_example": "Really?",
+              "hint_words": ["Really"]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

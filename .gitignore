@@ -1,0 +1,27 @@
+# Environment & Secrets
+.env
+backend/.env
+*.pem
+*.key
+
+# Python / Backend
+backend/.venv/
+__pycache__/
+*.py[cod]
+*.db
+*.sqlite
+*.sqlite3
+.pytest_cache/
+
+# Mobile / Node / Expo
+mobile/node_modules/
+mobile/.expo/
+mobile/dist/
+mobile/web-build/
+npm-debug.log*
+yarn-error.log*
+
+# OS & Temp
+.DS_Store
+Thumbs.db
+scratch/

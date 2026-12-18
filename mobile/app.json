@@ -1,0 +1,19 @@
+{
+  "expo": {
+    "name": "LinguaAI",
+    "slug": "linguaai",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "platforms": ["ios", "android", "web"],
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSMicrophoneUsageDescription": "LinguaAI uses the microphone for Push-to-Talk speaking practice."
+      }
+    },
+    "android": {
+      "permissions": ["RECORD_AUDIO"]
+    }
+  }
+}
